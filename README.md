@@ -1,4 +1,4 @@
-<p align="center"><a href="https://bharinosha.github.io/espectre/"><img src="docs/assets/banner.svg" alt="espectre" width="100%"></a></p>
+<p align="center"><a href="https://bharinosha.github.io/espectre/"><img src="https://github.com/bharinosha/espectre/raw/main/docs/assets/banner.svg" alt="espectre" width="100%"></a></p>
 
 <p align="center"><a href="https://bharinosha.github.io/espectre/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
